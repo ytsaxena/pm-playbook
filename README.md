@@ -1,5 +1,7 @@
 # PM Playbook — Vol. 01
 
+**Live site:** https://ytsaxena.github.io/pm-playbook/ (GitHub Pages, served from `main` of this repo; `.nojekyll` keeps `_cZxI5FkhWk.jpg` from being ignored).
+
 A standalone, responsive video carousel for **IT Wale Bhaiya** featuring six videos on SQL, AI, no-code and app growth. Every card's **thumbnail**, **title** and **"Watch on YouTube"** link open the video directly on YouTube in a new tab.
 
 ## Run it
